@@ -16,7 +16,7 @@ Three public sources, one snapshot a day, committed by a scheduled GitHub Action
 
 <!-- BEGIN:GENERATED -->
 
-_Updated **2026-12-03** · 14 snapshots collected · sources: Adzuna · Hacker News · US BLS_
+_Updated **2026-12-04** · 15 snapshots collected · sources: Adzuna · Hacker News · US BLS_
 
 ### IT postings by title
 
@@ -24,42 +24,42 @@ _CA · postings from the last 30 days · 345 unique postings in the sample_
 
 | Title | Postings | Median salary | Remote | Top employers |
 | --- | ---: | ---: | ---: | --- |
-| IT support | 1,979 | C$62,400 (n=14) | 12% | AGAT Laboratories, Northumberland Ferries Limited, TWD Technologies Ltd., Ocean Park Mechanical, Techo-Bloc |
-| systems administrator | 1,604 | C$92,500 (n=25) | 18% | STACK IT Recruitment, Roadpost, Company3, Terra Dygital Solutions, Houle Electric Limited |
-| cloud engineer | 822 | C$138,800 (n=18) | 10% | Flexstaf IT, Scotiabank, Reitmans  Ltée/Ltd, Varicent, goeasy |
-| data analyst | 583 | C$84,200 (n=18) | 6% | iA Financial Group, Navitas, PCL Construction, Chandos, Rodan Energy Solutions Inc. |
-| network engineer | 464 | C$110,000 (n=25) | 20% | LanceSoft Inc, TMX, IREN, Default Project, Macpower Digital Assets Edge Private Limited |
-| help desk | 294 | C$72,800 (n=20) | 28% | VC3, Compu-Vision Consulting Inc., Flexstaf IT, Techo-Bloc, Spareminds Consulting Services Inc. |
-| security analyst | 147 | C$96,000 (n=21) | 8% | TD Bank, Toronto Parking Authority, First National, GreenShield, CDW |
+| IT support | 2,025 | C$61,200 (n=12) | 14% | AGAT Laboratories, Northumberland Ferries Limited, TWD Technologies Ltd., Ocean Park Mechanical, Techo-Bloc |
+| systems administrator | 1,623 | C$91,200 (n=24) | 20% | STACK IT Recruitment, Roadpost, Company3, Haisla Nation, Terra Dygital Solutions |
+| cloud engineer | 827 | C$140,100 (n=17) | 8% | TD Bank, Flexstaf IT, Scotiabank, Reitmans  Ltée/Ltd, Varicent |
+| data analyst | 552 | C$84,200 (n=18) | 4% | iA Financial Group, Armour Transportation Systems, Navitas, PCL Construction, Papigen |
+| network engineer | 470 | C$117,500 (n=22) | 16% | TMX, LanceSoft Inc, IREN, Default Project, Macpower Digital Assets Edge Private Limited |
+| help desk | 292 | C$61,400 (n=15) | 14% | VC3, County of Essex, Flexstaf IT, Techo-Bloc, Spareminds Consulting Services Inc. |
+| security analyst | 137 | C$96,500 (n=20) | 8% | TD Bank, Toronto Parking Authority, GoSecure, Canadian Bank Note Company, First National |
 
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="238" viewBox="0 0 760 238" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif"><text x="0" y="22.8" font-size="12" fill="#57606a">IT support</text><rect x="220" y="6.0" width="464.0" height="24" rx="3" fill="#2da44e" fill-opacity="0.85"/><text x="691.0" y="22.8" font-size="12" fill="#57606a">1,979</text><text x="0" y="55.8" font-size="12" fill="#57606a">systems administrator</text><rect x="220" y="39.0" width="376.1" height="24" rx="3" fill="#2da44e" fill-opacity="0.85"/><text x="603.1" y="55.8" font-size="12" fill="#57606a">1,604</text><text x="0" y="88.8" font-size="12" fill="#57606a">cloud engineer</text><rect x="220" y="72.0" width="192.7" height="24" rx="3" fill="#2da44e" fill-opacity="0.85"/><text x="419.7" y="88.8" font-size="12" fill="#57606a">822</text><text x="0" y="121.8" font-size="12" fill="#57606a">data analyst</text><rect x="220" y="105.0" width="136.7" height="24" rx="3" fill="#2da44e" fill-opacity="0.85"/><text x="363.7" y="121.8" font-size="12" fill="#57606a">583</text><text x="0" y="154.8" font-size="12" fill="#57606a">network engineer</text><rect x="220" y="138.0" width="108.8" height="24" rx="3" fill="#2da44e" fill-opacity="0.85"/><text x="335.8" y="154.8" font-size="12" fill="#57606a">464</text><text x="0" y="187.8" font-size="12" fill="#57606a">help desk</text><rect x="220" y="171.0" width="68.9" height="24" rx="3" fill="#2da44e" fill-opacity="0.85"/><text x="295.9" y="187.8" font-size="12" fill="#57606a">294</text><text x="0" y="220.8" font-size="12" fill="#57606a">security analyst</text><rect x="220" y="204.0" width="34.5" height="24" rx="3" fill="#2da44e" fill-opacity="0.85"/><text x="261.5" y="220.8" font-size="12" fill="#57606a">147</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="238" viewBox="0 0 760 238" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif"><text x="0" y="22.8" font-size="12" fill="#57606a">IT support</text><rect x="220" y="6.0" width="464.0" height="24" rx="3" fill="#2da44e" fill-opacity="0.85"/><text x="691.0" y="22.8" font-size="12" fill="#57606a">2,025</text><text x="0" y="55.8" font-size="12" fill="#57606a">systems administrator</text><rect x="220" y="39.0" width="371.9" height="24" rx="3" fill="#2da44e" fill-opacity="0.85"/><text x="598.9" y="55.8" font-size="12" fill="#57606a">1,623</text><text x="0" y="88.8" font-size="12" fill="#57606a">cloud engineer</text><rect x="220" y="72.0" width="189.5" height="24" rx="3" fill="#2da44e" fill-opacity="0.85"/><text x="416.5" y="88.8" font-size="12" fill="#57606a">827</text><text x="0" y="121.8" font-size="12" fill="#57606a">data analyst</text><rect x="220" y="105.0" width="126.5" height="24" rx="3" fill="#2da44e" fill-opacity="0.85"/><text x="353.5" y="121.8" font-size="12" fill="#57606a">552</text><text x="0" y="154.8" font-size="12" fill="#57606a">network engineer</text><rect x="220" y="138.0" width="107.7" height="24" rx="3" fill="#2da44e" fill-opacity="0.85"/><text x="334.7" y="154.8" font-size="12" fill="#57606a">470</text><text x="0" y="187.8" font-size="12" fill="#57606a">help desk</text><rect x="220" y="171.0" width="66.9" height="24" rx="3" fill="#2da44e" fill-opacity="0.85"/><text x="293.9" y="187.8" font-size="12" fill="#57606a">292</text><text x="0" y="220.8" font-size="12" fill="#57606a">security analyst</text><rect x="220" y="204.0" width="31.4" height="24" rx="3" fill="#2da44e" fill-opacity="0.85"/><text x="258.4" y="220.8" font-size="12" fill="#57606a">137</text></svg>
 
 _Each query is an independent Adzuna search, so rows overlap and do not add up._
 
 #### Postings matching the queries, per run
 
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="200" viewBox="0 0 760 200" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif"><line x1="58" y1="174.0" x2="742" y2="174.0" stroke="#d0d7de" stroke-width="1"/><text x="52" y="177.5" font-size="11" fill="#57606a" text-anchor="end">5,013</text><line x1="58" y1="95.0" x2="742" y2="95.0" stroke="#d0d7de" stroke-width="1"/><text x="52" y="98.5" font-size="11" fill="#57606a" text-anchor="end">7,613</text><line x1="58" y1="16.0" x2="742" y2="16.0" stroke="#d0d7de" stroke-width="1"/><text x="52" y="19.5" font-size="11" fill="#57606a" text-anchor="end">10,213</text><polyline points="58.0,34.2 110.6,142.9 163.2,144.3 215.8,143.4 268.5,141.3 321.1,147.5 373.7,148.8 426.3,145.5 478.9,150.9 531.5,142.8 584.2,144.7 636.8,152.7 689.4,155.8 742.0,147.3" fill="none" stroke="#2da44e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="58.0" cy="34.2" r="2.6" fill="#2da44e"/><circle cx="110.6" cy="142.9" r="2.6" fill="#2da44e"/><circle cx="163.2" cy="144.3" r="2.6" fill="#2da44e"/><circle cx="215.8" cy="143.4" r="2.6" fill="#2da44e"/><circle cx="268.5" cy="141.3" r="2.6" fill="#2da44e"/><circle cx="321.1" cy="147.5" r="2.6" fill="#2da44e"/><circle cx="373.7" cy="148.8" r="2.6" fill="#2da44e"/><circle cx="426.3" cy="145.5" r="2.6" fill="#2da44e"/><circle cx="478.9" cy="150.9" r="2.6" fill="#2da44e"/><circle cx="531.5" cy="142.8" r="2.6" fill="#2da44e"/><circle cx="584.2" cy="144.7" r="2.6" fill="#2da44e"/><circle cx="636.8" cy="152.7" r="2.6" fill="#2da44e"/><circle cx="689.4" cy="155.8" r="2.6" fill="#2da44e"/><circle cx="742.0" cy="147.3" r="2.6" fill="#2da44e"/><text x="58" y="193" font-size="11" fill="#57606a">2026-11-18</text><text x="742" y="193" font-size="11" fill="#57606a" text-anchor="end">2026-12-03</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="200" viewBox="0 0 760 200" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif"><line x1="58" y1="174.0" x2="742" y2="174.0" stroke="#d0d7de" stroke-width="1"/><text x="52" y="177.5" font-size="11" fill="#57606a" text-anchor="end">5,013</text><line x1="58" y1="95.0" x2="742" y2="95.0" stroke="#d0d7de" stroke-width="1"/><text x="52" y="98.5" font-size="11" fill="#57606a" text-anchor="end">7,613</text><line x1="58" y1="16.0" x2="742" y2="16.0" stroke="#d0d7de" stroke-width="1"/><text x="52" y="19.5" font-size="11" fill="#57606a" text-anchor="end">10,213</text><polyline points="58.0,34.2 106.9,142.9 155.7,144.3 204.6,143.4 253.4,141.3 302.3,147.5 351.1,148.8 400.0,145.5 448.9,150.9 497.7,142.8 546.6,144.7 595.4,152.7 644.3,155.8 693.1,147.3 742.0,146.3" fill="none" stroke="#2da44e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="58.0" cy="34.2" r="2.6" fill="#2da44e"/><circle cx="106.9" cy="142.9" r="2.6" fill="#2da44e"/><circle cx="155.7" cy="144.3" r="2.6" fill="#2da44e"/><circle cx="204.6" cy="143.4" r="2.6" fill="#2da44e"/><circle cx="253.4" cy="141.3" r="2.6" fill="#2da44e"/><circle cx="302.3" cy="147.5" r="2.6" fill="#2da44e"/><circle cx="351.1" cy="148.8" r="2.6" fill="#2da44e"/><circle cx="400.0" cy="145.5" r="2.6" fill="#2da44e"/><circle cx="448.9" cy="150.9" r="2.6" fill="#2da44e"/><circle cx="497.7" cy="142.8" r="2.6" fill="#2da44e"/><circle cx="546.6" cy="144.7" r="2.6" fill="#2da44e"/><circle cx="595.4" cy="152.7" r="2.6" fill="#2da44e"/><circle cx="644.3" cy="155.8" r="2.6" fill="#2da44e"/><circle cx="693.1" cy="147.3" r="2.6" fill="#2da44e"/><circle cx="742.0" cy="146.3" r="2.6" fill="#2da44e"/><text x="58" y="193" font-size="11" fill="#57606a">2026-11-18</text><text x="742" y="193" font-size="11" fill="#57606a" text-anchor="end">2026-12-04</text></svg>
 
 _The searches overlap, so this total double-counts jobs matching more than one title._
 
 ### What Hacker News is hiring for
 
-_[Ask HN: Who is hiring? (December 2026)](https://news.ycombinator.com/item?id=50716606) · 233 comments indexed · 214 substantive posts · 20% mention remote_
+_[Ask HN: Who is hiring? (December 2026)](https://news.ycombinator.com/item?id=50716606) · 270 comments indexed · 249 substantive posts · 22% mention remote_
 
 | Track | Posts mentioning it |
 | --- | ---: |
-| Cloud / DevOps | 36 |
-| Data / analytics | 9 |
-| IT management / PM | 6 |
-| IT support / help desk | 2 |
-| Networking | 1 |
-| Security | 6 |
-| Software engineering | 74 |
-| Systems / infrastructure | 31 |
+| Cloud / DevOps | 48 |
+| Data / analytics | 12 |
+| IT management / PM | 8 |
+| IT support / help desk | 4 |
+| Networking | 2 |
+| Security | 10 |
+| Software engineering | 85 |
+| Systems / infrastructure | 37 |
 
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="255" viewBox="0 0 760 255" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif"><text x="0" y="21.4" font-size="12" fill="#57606a">Cloud / DevOps</text><rect x="220" y="6.0" width="225.7" height="22" rx="3" fill="#2da44e" fill-opacity="0.85"/><text x="452.7" y="21.4" font-size="12" fill="#57606a">36</text><text x="0" y="52.4" font-size="12" fill="#57606a">Data / analytics</text><rect x="220" y="37.0" width="56.4" height="22" rx="3" fill="#2da44e" fill-opacity="0.85"/><text x="283.4" y="52.4" font-size="12" fill="#57606a">9</text><text x="0" y="83.4" font-size="12" fill="#57606a">IT management / PM</text><rect x="220" y="68.0" width="37.6" height="22" rx="3" fill="#2da44e" fill-opacity="0.85"/><text x="264.6" y="83.4" font-size="12" fill="#57606a">6</text><text x="0" y="114.4" font-size="12" fill="#57606a">IT support / help desk</text><rect x="220" y="99.0" width="12.5" height="22" rx="3" fill="#2da44e" fill-opacity="0.85"/><text x="239.5" y="114.4" font-size="12" fill="#57606a">2</text><text x="0" y="145.4" font-size="12" fill="#57606a">Networking</text><rect x="220" y="130.0" width="6.3" height="22" rx="3" fill="#2da44e" fill-opacity="0.85"/><text x="233.3" y="145.4" font-size="12" fill="#57606a">1</text><text x="0" y="176.4" font-size="12" fill="#57606a">Security</text><rect x="220" y="161.0" width="37.6" height="22" rx="3" fill="#2da44e" fill-opacity="0.85"/><text x="264.6" y="176.4" font-size="12" fill="#57606a">6</text><text x="0" y="207.4" font-size="12" fill="#57606a">Software engineering</text><rect x="220" y="192.0" width="464.0" height="22" rx="3" fill="#2da44e" fill-opacity="0.85"/><text x="691.0" y="207.4" font-size="12" fill="#57606a">74</text><text x="0" y="238.4" font-size="12" fill="#57606a">Systems / infrastructure</text><rect x="220" y="223.0" width="194.4" height="22" rx="3" fill="#2da44e" fill-opacity="0.85"/><text x="421.4" y="238.4" font-size="12" fill="#57606a">31</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="255" viewBox="0 0 760 255" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif"><text x="0" y="21.4" font-size="12" fill="#57606a">Cloud / DevOps</text><rect x="220" y="6.0" width="262.0" height="22" rx="3" fill="#2da44e" fill-opacity="0.85"/><text x="489.0" y="21.4" font-size="12" fill="#57606a">48</text><text x="0" y="52.4" font-size="12" fill="#57606a">Data / analytics</text><rect x="220" y="37.0" width="65.5" height="22" rx="3" fill="#2da44e" fill-opacity="0.85"/><text x="292.5" y="52.4" font-size="12" fill="#57606a">12</text><text x="0" y="83.4" font-size="12" fill="#57606a">IT management / PM</text><rect x="220" y="68.0" width="43.7" height="22" rx="3" fill="#2da44e" fill-opacity="0.85"/><text x="270.7" y="83.4" font-size="12" fill="#57606a">8</text><text x="0" y="114.4" font-size="12" fill="#57606a">IT support / help desk</text><rect x="220" y="99.0" width="21.8" height="22" rx="3" fill="#2da44e" fill-opacity="0.85"/><text x="248.8" y="114.4" font-size="12" fill="#57606a">4</text><text x="0" y="145.4" font-size="12" fill="#57606a">Networking</text><rect x="220" y="130.0" width="10.9" height="22" rx="3" fill="#2da44e" fill-opacity="0.85"/><text x="237.9" y="145.4" font-size="12" fill="#57606a">2</text><text x="0" y="176.4" font-size="12" fill="#57606a">Security</text><rect x="220" y="161.0" width="54.6" height="22" rx="3" fill="#2da44e" fill-opacity="0.85"/><text x="281.6" y="176.4" font-size="12" fill="#57606a">10</text><text x="0" y="207.4" font-size="12" fill="#57606a">Software engineering</text><rect x="220" y="192.0" width="464.0" height="22" rx="3" fill="#2da44e" fill-opacity="0.85"/><text x="691.0" y="207.4" font-size="12" fill="#57606a">85</text><text x="0" y="238.4" font-size="12" fill="#57606a">Systems / infrastructure</text><rect x="220" y="223.0" width="202.0" height="22" rx="3" fill="#2da44e" fill-opacity="0.85"/><text x="429.0" y="238.4" font-size="12" fill="#57606a">37</text></svg>
 
-Most-mentioned tools and platforms: `aws` 20 · `azure` 2 · `dbt` 1 · `docker` 4 · `gcp` 6 · `kubernetes` 9 · `linux` 15 · `python` 45 · `snowflake` 2 · `sql` 7 · `terraform` 7
+Most-mentioned tools and platforms: `aws` 26 · `azure` 3 · `dbt` 1 · `docker` 7 · `gcp` 6 · `kubernetes` 13 · `linux` 15 · `palo alto` 1 · `python` 53 · `snowflake` 5 · `sql` 8 · `terraform` 10
 
 ### US information sector (BLS)
 
@@ -71,7 +71,7 @@ _Monthly, seasonally adjusted · reference month 2026-10_
 | Information sector hires | 106k | +19k | +34k |
 | Information sector quits | 36k | -1k | 0k |
 | Information sector layoffs and discharges | 74k | +25k | +36k |
-| Information sector employment | 2.7M | -1k | -119k |
+| Information sector employment | 2.7M | +1k | -109k |
 | All US job openings (context) | 7.7M | +214k | +569k |
 
 Information-sector postings are **1.0%** of all US job openings.
@@ -84,6 +84,7 @@ Information-sector postings are **1.0%** of all US job openings.
 
 | Date | Matching postings | HN posts | Info openings |
 | --- | ---: | ---: | ---: |
+| 2026-12-04 | 5,926 | 249 | 81k |
 | 2026-12-03 | 5,893 | 214 | 81k |
 | 2026-12-02 | 5,613 | 122 | 81k |
 | 2026-12-01 | 5,715 | 327 | 116k |
@@ -93,7 +94,6 @@ Information-sector postings are **1.0%** of all US job openings.
 | 2026-11-26 | 5,950 | 329 | 116k |
 | 2026-11-25 | 5,842 | 329 | 116k |
 | 2026-11-24 | 5,885 | 330 | 116k |
-| 2026-11-22 | 6,090 | 332 | 116k |
 
 Full time series: [`data/history.csv`](data/history.csv)
 
