@@ -6,11 +6,11 @@
     "status": "ok",
     "titles": [
       {
-        "count": 2015,
+        "count": 2016,
         "median_salary": 60000.0,
         "query": "IT support",
-        "remote_share": 0.2,
-        "salary_samples": 15,
+        "remote_share": 0.22,
+        "salary_samples": 14,
         "sampled": 50,
         "top_companies": [
           "AGAT Laboratories",
@@ -21,11 +21,11 @@
         ]
       },
       {
-        "count": 1603,
-        "median_salary": 92500.0,
+        "count": 1616,
+        "median_salary": 93050.0,
         "query": "systems administrator",
         "remote_share": 0.16,
-        "salary_samples": 21,
+        "salary_samples": 22,
         "sampled": 50,
         "top_companies": [
           "Roadpost",
@@ -36,11 +36,11 @@
         ]
       },
       {
-        "count": 806,
-        "median_salary": 142450.0,
+        "count": 832,
+        "median_salary": 141425.0,
         "query": "cloud engineer",
-        "remote_share": 0.12,
-        "salary_samples": 15,
+        "remote_share": 0.1,
+        "salary_samples": 16,
         "sampled": 50,
         "top_companies": [
           "Scotiabank",
@@ -51,63 +51,63 @@
         ]
       },
       {
-        "count": 566,
+        "count": 584,
         "median_salary": 86700.0,
         "query": "data analyst",
-        "remote_share": 0.06,
-        "salary_samples": 18,
+        "remote_share": 0.02,
+        "salary_samples": 20,
         "sampled": 50,
         "top_companies": [
           "CYNET SYSTEMS",
           "J M Group Inc",
           "Papigen",
-          "Default Project",
-          "Teckhorizon Inc"
+          "Teckhorizon Inc",
+          "Navitas"
         ]
       },
       {
-        "count": 469,
+        "count": 467,
         "median_salary": 107807.0,
         "query": "network engineer",
-        "remote_share": 0.12,
-        "salary_samples": 22,
+        "remote_share": 0.1,
+        "salary_samples": 20,
         "sampled": 50,
         "top_companies": [
           "LanceSoft Inc",
           "TMX",
           "IREN",
-          "Default Project",
-          "Macpower Digital Assets Edge Private Limited"
+          "Macpower Digital Assets Edge Private Limited",
+          "FirstOntario Credit Union"
         ]
       },
       {
-        "count": 269,
-        "median_salary": 59905.0,
+        "count": 276,
+        "median_salary": 66430.0,
         "query": "help desk",
         "remote_share": 0.16,
-        "salary_samples": 10,
+        "salary_samples": 8,
         "sampled": 50,
         "top_companies": [
           "VC3",
-          "Amicis Global",
+          "Halton Healthcare",
           "ZTR",
-          "Techo-Bloc",
-          "Spareminds Consulting Services Inc."
+          "Thermon",
+          "Techo-Bloc"
         ]
       },
       {
-        "count": 146,
-        "median_salary": 95455.0,
+        "count": 155,
+        "median_salary": 95254.75,
         "query": "security analyst",
         "remote_share": 0.04,
-        "salary_samples": 21,
+        "salary_samples": 20,
         "sampled": 50,
         "top_companies": [
           "TD Bank",
+          "Intact Financial",
           "Canadian Bank Note Company",
           "First National",
-          "GoSecure",
-          "CDW"
+          "GoSecure"
         ]
       }
     ],
@@ -115,15 +115,15 @@
       "VC3",
       "TD Bank",
       "CYNET SYSTEMS",
-      "Default Project",
-      "Teckhorizon Inc",
       "J M Group Inc",
       "Insight Global",
       "Spareminds Consulting Services Inc.",
       "Epsilon Solutions LTD",
-      "LanceSoft Inc"
+      "LanceSoft Inc",
+      "IREN",
+      "Teckhorizon Inc"
     ],
-    "total_postings": 5874,
+    "total_postings": 5946,
     "unique_postings": 347,
     "window_days": 30
   },
@@ -750,12 +750,12 @@
     },
     "status": "ok"
   },
-  "collected_at": "2026-12-16 06:32 UTC",
+  "collected_at": "2026-12-16 21:42 UTC",
   "date": "2026-12-16",
   "hn": {
-    "comments_indexed": 391,
+    "comments_indexed": 397,
     "mentions": {
-      "aws": 30,
+      "aws": 32,
       "azure": 8,
       "dbt": 2,
       "docker": 9,
@@ -763,26 +763,26 @@
       "jira": 1,
       "kubernetes": 15,
       "linux": 19,
-      "python": 63,
+      "python": 64,
       "snowflake": 5,
       "sql": 15,
       "terraform": 13
     },
     "posted_at": "2026-12-01T16:01:40Z",
-    "posts": 341,
-    "remote_share": 0.223,
+    "posts": 347,
+    "remote_share": 0.225,
     "status": "ok",
     "story_id": "50716606",
     "story_title": "Ask HN: Who is hiring? (December 2026)",
     "thread_url": "https://news.ycombinator.com/item?id=50716606",
     "tracks": {
-      "Cloud / DevOps": 63,
+      "Cloud / DevOps": 65,
       "Data / analytics": 18,
       "IT management / PM": 11,
       "IT support / help desk": 6,
       "Networking": 3,
       "Security": 14,
-      "Software engineering": 122,
+      "Software engineering": 125,
       "Systems / infrastructure": 53
     }
   }
