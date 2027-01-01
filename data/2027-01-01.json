@@ -1,0 +1,501 @@
+{
+  "adzuna": {
+    "country": "ca",
+    "currency": "CAD",
+    "median_salary": 90000.0,
+    "status": "ok",
+    "titles": [
+      {
+        "count": 1552,
+        "median_salary": 60000.0,
+        "query": "IT support",
+        "remote_share": 0.12,
+        "salary_samples": 19,
+        "sampled": 50,
+        "top_companies": [
+          "Broadstreet Properties LTD",
+          "Heritage Service Group Canada",
+          "Velocity Solutions",
+          "Techo-Bloc",
+          "iQmetrix"
+        ]
+      },
+      {
+        "count": 1532,
+        "median_salary": 90000.0,
+        "query": "systems administrator",
+        "remote_share": 0.08,
+        "salary_samples": 26,
+        "sampled": 50,
+        "top_companies": [
+          "STACK IT Recruitment",
+          "Houle Electric Limited",
+          "Braze",
+          "Varite, Inc",
+          "Kastech Software Solutions Group"
+        ]
+      },
+      {
+        "count": 710,
+        "median_salary": 142450.0,
+        "query": "cloud engineer",
+        "remote_share": 0.1,
+        "salary_samples": 16,
+        "sampled": 50,
+        "top_companies": [
+          "Scotiabank",
+          "McKesson",
+          "Source Code",
+          "Deloitte",
+          "Celestica"
+        ]
+      },
+      {
+        "count": 533,
+        "median_salary": 85000.0,
+        "query": "data analyst",
+        "remote_share": 0.14,
+        "salary_samples": 23,
+        "sampled": 50,
+        "top_companies": [
+          "CYNET SYSTEMS",
+          "DeVry Greenhouses",
+          "Mercor",
+          "J M Group Inc",
+          "McGill University"
+        ]
+      },
+      {
+        "count": 475,
+        "median_salary": 107807.0,
+        "query": "network engineer",
+        "remote_share": 0.14,
+        "salary_samples": 16,
+        "sampled": 50,
+        "top_companies": [
+          "Charter Telecom",
+          "Diversified",
+          "LanceSoft Inc",
+          "FirstOntario Credit Union",
+          "Hire DigITalent"
+        ]
+      },
+      {
+        "count": 263,
+        "median_salary": 60000.0,
+        "query": "help desk",
+        "remote_share": 0.14,
+        "salary_samples": 11,
+        "sampled": 50,
+        "top_companies": [
+          "Techo-Bloc",
+          "Halton Healthcare",
+          "Amicis Global",
+          "Camis",
+          "ZTR"
+        ]
+      },
+      {
+        "count": 144,
+        "median_salary": 98605.0,
+        "query": "security analyst",
+        "remote_share": 0.08,
+        "salary_samples": 19,
+        "sampled": 50,
+        "top_companies": [
+          "General Dynamics Mission Systems - Canada",
+          "Google",
+          "TD Bank",
+          "Royal Bank of Canada",
+          "Kal Tire"
+        ]
+      }
+    ],
+    "top_companies": [
+      "Broadstreet Properties LTD",
+      "CYNET SYSTEMS",
+      "Amicis Global",
+      "P@thlion Staffing Careers",
+      "LanceSoft Inc",
+      "Charter Telecom",
+      "Mercor",
+      "Diversified",
+      "Scotiabank",
+      "Source Code"
+    ],
+    "total_postings": 5209,
+    "unique_postings": 343,
+    "window_days": 30
+  },
+  "bls": {
+    "info_share_of_openings": 1.0,
+    "latest_period": "2026-10",
+    "series": {
+      "all_openings": {
+        "history": [
+          {
+            "period": "2026-01",
+            "value": 7240.0
+          },
+          {
+            "period": "2026-02",
+            "value": 6922.0
+          },
+          {
+            "period": "2026-03",
+            "value": 6887.0
+          },
+          {
+            "period": "2026-04",
+            "value": 7585.0
+          },
+          {
+            "period": "2026-05",
+            "value": 7537.0
+          },
+          {
+            "period": "2026-06",
+            "value": 7182.0
+          },
+          {
+            "period": "2026-07",
+            "value": 7335.0
+          },
+          {
+            "period": "2026-08",
+            "value": 7190.0
+          },
+          {
+            "period": "2026-09",
+            "value": 7525.0
+          },
+          {
+            "period": "2026-10",
+            "value": 7739.0
+          }
+        ],
+        "id": "JTS000000000000000JOL",
+        "label": "All US job openings (context)",
+        "mom_change": 214.0,
+        "period": "2026-10",
+        "period_label": "October",
+        "previous": 7525.0,
+        "unit": "thousands",
+        "value": 7739.0,
+        "year_ago": null,
+        "yoy_change": null
+      },
+      "info_employment": {
+        "history": [
+          {
+            "period": "2026-01",
+            "value": 2815.0
+          },
+          {
+            "period": "2026-02",
+            "value": 2792.0
+          },
+          {
+            "period": "2026-03",
+            "value": 2793.0
+          },
+          {
+            "period": "2026-04",
+            "value": 2787.0
+          },
+          {
+            "period": "2026-05",
+            "value": 2782.0
+          },
+          {
+            "period": "2026-06",
+            "value": 2763.0
+          },
+          {
+            "period": "2026-07",
+            "value": 2767.0
+          },
+          {
+            "period": "2026-08",
+            "value": 2746.0
+          },
+          {
+            "period": "2026-09",
+            "value": 2736.0
+          },
+          {
+            "period": "2026-10",
+            "value": 2738.0
+          },
+          {
+            "period": "2026-11",
+            "value": 2739.0
+          }
+        ],
+        "id": "CES5000000001",
+        "label": "Information sector employment",
+        "mom_change": 1.0,
+        "period": "2026-11",
+        "period_label": "November",
+        "previous": 2738.0,
+        "unit": "thousands",
+        "value": 2739.0,
+        "year_ago": null,
+        "yoy_change": null
+      },
+      "info_hires": {
+        "history": [
+          {
+            "period": "2026-01",
+            "value": 91.0
+          },
+          {
+            "period": "2026-02",
+            "value": 71.0
+          },
+          {
+            "period": "2026-03",
+            "value": 89.0
+          },
+          {
+            "period": "2026-04",
+            "value": 78.0
+          },
+          {
+            "period": "2026-05",
+            "value": 79.0
+          },
+          {
+            "period": "2026-06",
+            "value": 73.0
+          },
+          {
+            "period": "2026-07",
+            "value": 62.0
+          },
+          {
+            "period": "2026-08",
+            "value": 70.0
+          },
+          {
+            "period": "2026-09",
+            "value": 87.0
+          },
+          {
+            "period": "2026-10",
+            "value": 106.0
+          }
+        ],
+        "id": "JTS510000000000000HIL",
+        "label": "Information sector hires",
+        "mom_change": 19.0,
+        "period": "2026-10",
+        "period_label": "October",
+        "previous": 87.0,
+        "unit": "thousands",
+        "value": 106.0,
+        "year_ago": null,
+        "yoy_change": null
+      },
+      "info_layoffs": {
+        "history": [
+          {
+            "period": "2026-01",
+            "value": 50.0
+          },
+          {
+            "period": "2026-02",
+            "value": 53.0
+          },
+          {
+            "period": "2026-03",
+            "value": 60.0
+          },
+          {
+            "period": "2026-04",
+            "value": 55.0
+          },
+          {
+            "period": "2026-05",
+            "value": 44.0
+          },
+          {
+            "period": "2026-06",
+            "value": 54.0
+          },
+          {
+            "period": "2026-07",
+            "value": 38.0
+          },
+          {
+            "period": "2026-08",
+            "value": 42.0
+          },
+          {
+            "period": "2026-09",
+            "value": 49.0
+          },
+          {
+            "period": "2026-10",
+            "value": 74.0
+          }
+        ],
+        "id": "JTS510000000000000LDL",
+        "label": "Information sector layoffs and discharges",
+        "mom_change": 25.0,
+        "period": "2026-10",
+        "period_label": "October",
+        "previous": 49.0,
+        "unit": "thousands",
+        "value": 74.0,
+        "year_ago": null,
+        "yoy_change": null
+      },
+      "info_openings": {
+        "history": [
+          {
+            "period": "2026-01",
+            "value": 100.0
+          },
+          {
+            "period": "2026-02",
+            "value": 80.0
+          },
+          {
+            "period": "2026-03",
+            "value": 83.0
+          },
+          {
+            "period": "2026-04",
+            "value": 82.0
+          },
+          {
+            "period": "2026-05",
+            "value": 72.0
+          },
+          {
+            "period": "2026-06",
+            "value": 89.0
+          },
+          {
+            "period": "2026-07",
+            "value": 78.0
+          },
+          {
+            "period": "2026-08",
+            "value": 91.0
+          },
+          {
+            "period": "2026-09",
+            "value": 92.0
+          },
+          {
+            "period": "2026-10",
+            "value": 81.0
+          }
+        ],
+        "id": "JTS510000000000000JOL",
+        "label": "Information sector job openings",
+        "mom_change": -11.0,
+        "period": "2026-10",
+        "period_label": "October",
+        "previous": 92.0,
+        "unit": "thousands",
+        "value": 81.0,
+        "year_ago": null,
+        "yoy_change": null
+      },
+      "info_quits": {
+        "history": [
+          {
+            "period": "2026-01",
+            "value": 40.0
+          },
+          {
+            "period": "2026-02",
+            "value": 42.0
+          },
+          {
+            "period": "2026-03",
+            "value": 31.0
+          },
+          {
+            "period": "2026-04",
+            "value": 26.0
+          },
+          {
+            "period": "2026-05",
+            "value": 32.0
+          },
+          {
+            "period": "2026-06",
+            "value": 28.0
+          },
+          {
+            "period": "2026-07",
+            "value": 28.0
+          },
+          {
+            "period": "2026-08",
+            "value": 40.0
+          },
+          {
+            "period": "2026-09",
+            "value": 37.0
+          },
+          {
+            "period": "2026-10",
+            "value": 36.0
+          }
+        ],
+        "id": "JTS510000000000000QUL",
+        "label": "Information sector quits",
+        "mom_change": -1.0,
+        "period": "2026-10",
+        "period_label": "October",
+        "previous": 37.0,
+        "unit": "thousands",
+        "value": 36.0,
+        "year_ago": null,
+        "yoy_change": null
+      }
+    },
+    "status": "ok"
+  },
+  "collected_at": "2027-01-01 20:51 UTC",
+  "date": "2027-01-01",
+  "hn": {
+    "comments_indexed": 397,
+    "mentions": {
+      "aws": 31,
+      "azure": 7,
+      "dbt": 1,
+      "docker": 8,
+      "gcp": 7,
+      "jira": 1,
+      "kubernetes": 15,
+      "linux": 17,
+      "python": 64,
+      "snowflake": 5,
+      "sql": 14,
+      "terraform": 12
+    },
+    "posted_at": "2026-12-01T16:01:40Z",
+    "posts": 346,
+    "remote_share": 0.214,
+    "status": "ok",
+    "story_id": "50716606",
+    "story_title": "Ask HN: Who is hiring? (December 2026)",
+    "thread_url": "https://news.ycombinator.com/item?id=50716606",
+    "tracks": {
+      "Cloud / DevOps": 62,
+      "Data / analytics": 17,
+      "IT management / PM": 11,
+      "IT support / help desk": 5,
+      "Networking": 2,
+      "Security": 14,
+      "Software engineering": 119,
+      "Systems / infrastructure": 52
+    }
+  }
+}
